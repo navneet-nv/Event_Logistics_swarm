@@ -1,4 +1,5 @@
-# EL Swarm — Event Logistics Swarm
+# EL Swarm — Event Logistics Swarm 
+This project was made during the Neurathon 2026 and I am currently improving it to reduce the bugs that were present in it during hackathon submission.
 
 > A multi-agent AI platform for end-to-end event management.
 
